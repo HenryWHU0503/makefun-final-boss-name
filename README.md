@@ -1,2 +1,1 @@
-# makefun-final-boss-name
-make.fun entry for Name the Final Boss
+This is a make.fun entry, main.py will be added by Muse.
